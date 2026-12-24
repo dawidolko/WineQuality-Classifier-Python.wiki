@@ -10,7 +10,7 @@ Yes. `run_experiment.py` overwrites the CSV, TeX and HTML files in `results/`. W
 
 ### The PNG charts in `results/` are not regenerated. Why?
 
-The code only writes Plotly HTML (`results/wykresy/*.html`). The `img_*.png` files are committed static images used by the README and by `docs/build_pptx.py`; the README's claim that `run_experiment.py` produces them does not match the code.
+The code only writes Plotly HTML (`results/wykresy/*.html`). The `img_*.png` files are committed static images used by the README and by `docs/build_pptx.py`.
 
 ### Is the `Id` column used as a feature?
 
