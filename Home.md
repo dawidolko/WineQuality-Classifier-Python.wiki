@@ -1,5 +1,7 @@
 # Wine Quality Classification
 
+![Wine Quality Classification: a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/WineQuality-Classifier-Python/images/banner.jpg)
+
 A machine learning study on the [Wine Quality](https://www.kaggle.com/datasets/yasserh/wine-quality-dataset) dataset (`data/WineQT.csv`, 1,143 rows). The target is the `quality` score (classes 3 to 8, heavily imbalanced toward 5 and 6).
 
 Nine classifier variants (Decision Tree, k-NN and Random Forest, three hyperparameter settings each) and a hard majority-voting ensemble over all nine are compared with stratified 5-fold cross-validation. Scaling happens inside each scikit-learn `Pipeline`, so the scaler never sees the test fold. Results are exported to CSV, LaTeX and interactive Plotly HTML, and a Streamlit app walks through the study.
@@ -20,6 +22,8 @@ From [`results/wyniki_szczegolowe.csv`](https://github.com/dawidolko/WineQuality
 
 Per-family means and maxima are in [`results/wyniki_agregaty_rodzin.csv`](https://github.com/dawidolko/WineQuality-Classifier-Python/blob/main/results/wyniki_agregaty_rodzin.csv); both tables also exist as `.tex`. Balanced accuracy averages recall over the six classes, so it sits well below accuracy on this imbalanced target (see [[FAQ]]).
 
+![Cross-validated accuracy and balanced accuracy for each of the nine classifier variants and the voting ensemble](https://raw.githubusercontent.com/dawidolko/WineQuality-Classifier-Python/main/results/img_modele.png)
+
 ## Features
 
 - Nine variants: `dt_gleb_5/15/25`, `knn_k5/k11/k21`, `rf_50/100/200`
@@ -30,6 +34,8 @@ Per-family means and maxima are in [`results/wyniki_agregaty_rodzin.csv`](https:
 - Metrics: `accuracy` and `balanced_accuracy`
 - Export to CSV, LaTeX (`DataFrame.to_latex`) and Plotly HTML in `results/wykresy/`; library versions recorded per run
 - Streamlit app with four tabs: project description, requirements and methodology, dataset (EDA), classification results
+
+![The Streamlit dashboard showing the project description tab with the study goal, comparison scope and a glossary of terms](https://raw.githubusercontent.com/dawidolko/WineQuality-Classifier-Python/main/docs/screenshots/dashboard.webp)
 
 ## Tech stack
 

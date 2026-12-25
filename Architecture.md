@@ -38,6 +38,8 @@ WineQuality-Classifier-Python/
 | RandomForest | `n_estimators` 50 / 100 / 200 with `max_depth` 10 / 15 / 20 |
 | Ensemble | `VotingClassifier(voting="hard")` over all nine pipelines |
 
+![Mean and maximum metrics aggregated per model family: DecisionTree, kNN and RandomForest](https://raw.githubusercontent.com/dawidolko/WineQuality-Classifier-Python/main/results/img_agregaty.png)
+
 ## Data flow
 
 ```mermaid
@@ -52,3 +54,5 @@ flowchart LR
     CV --> H[results/wykresy/*.html]
     T & H --> S[streamlit_app.py]
 ```
+
+![Pipeline diagram: data loading and validation, feature/label split, MinMax scaling inside a Pipeline, stratified 5-fold cross-validation of nine variants plus the voting ensemble, and export of CSV, LaTeX and HTML artifacts](https://raw.githubusercontent.com/dawidolko/WineQuality-Classifier-Python/main/docs/diagrams/pipeline.svg)
